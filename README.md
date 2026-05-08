@@ -1,31 +1,26 @@
 # App Bengkel Lathifah - Aplikasi Manajemen Bengkel
 
-## Fitur
-- Dashboard stats ^amp; recent transactions
-- Live search di tables
-- Quick pelanggan select untuk transaksi
-- CSV export laporan
-- Modern UI
+## Sprint 1 (Prototype / Tampilan)
+Saat ini aplikasi berfokus pada **prototype tampilan (UI)**. Menu fitur selain Dashboard merupakan **view only** (belum masuk scope proses bisnis).
 
-## Development
-```
-build.bat  # Builds installer ^amp; bundle in dist/
-```
+## Fitur yang tersedia di Sprint 1
+- Dashboard stats & recent transactions (tampilan)
+- Layout/menu utama aplikasi
 
-## Bundle ^amp; Installer (Production Ready)
-1. **Installer**: `dist/AppBengkel-Installer.exe`
-   - Install ke Program Files
-   - Auto shortcuts (Desktop/Start Menu)
-   - Bundled JRE ^amp; SQLite
+## Cara Menjalankan (Sprint 1)
+Jalankan class `Main`.
 
-2. **Portable ZIP**: `dist/AppBengkel-Bundle.zip`
-   - Extract ke folder
-   - Run `run.bat` or double-click EXE/JAR
-   - DB auto-init if missing
+### Opsi 1: via IDE (disarankan)
+- Buka `src/Main.java`
+- Run `Main`
 
-**Login**: admin/admin123 or kasir/kasir123
+### Opsi 2: via Terminal (direktori root proyek)
+- Pastikan paket/struktur folder mengikuti isi project (ada `src/gui`, `src/dao`, dst.)
+- Jalankan `Main` yang akan membuka **LoginFrame** terlebih dahulu.
 
-## Distribusi
-Download ZIP/EXE, no Java install needed! Self-contained.
+## Login (untuk masuk UI)
+- (sesuaikan dengan data user yang ada di database project)
 
-App ready for production! 🚀
+## Catatan
+- Karena Sprint 1 masih prototype, klik menu selain Dashboard dapat menampilkan pesan bahwa fitur belum masuk scope.
+
